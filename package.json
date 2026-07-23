@@ -1,0 +1,13 @@
+{
+  "name": "tailwind-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./style.css -o ./output.css --minify",
+    "watch": "tailwindcss -i ./style.css -o ./output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.2",
+    "tailwindcss": "^4.3.2"
+  }
+}
